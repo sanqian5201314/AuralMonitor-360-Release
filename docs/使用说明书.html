@@ -170,27 +170,32 @@
     </header>
 
     <div class="alert-box">
-        <strong>说明：</strong>本安装包仅包含 <strong>AuralMonitor 360</strong> 本体（独立桌面版与 VST3 插件）及内置默认 BRIR 听音室脉冲，<strong>不捆绑任何第三方虚拟声卡或播放器安装程序</strong>。在 DAW 插件模式下开箱即用；若需在独立版中监听系统全局或播放器全景声，请按下方第 2 节指引自行前往官网安装虚拟声卡。
+        <strong>说明：</strong><strong>聆境 · Auralis 360 v1.1</strong> 已内置<strong>全流媒体免驱直通引擎</strong>（支持 QQ 音乐 7.1.4 全景声、Apple Music 杜比全景声与无损、网易云、B 站等免虚拟声卡直通）并<strong>静态链接 VC++ 运行库</strong>（干净系统零依赖双击即用）。仅在打游戏（5.1/7.1）或接管全系统声音时，才需按第 2 节自行安装虚拟声卡。
     </div>
 
-    <h2>一、两种使用模式</h2>
+    <h2>一、三种使用模式</h2>
     <table>
         <thead>
             <tr>
-                <th style="width: 22%;">使用模式</th>
+                <th style="width: 24%;">使用模式</th>
                 <th style="width: 38%;">适用场景</th>
-                <th style="width: 40%;">是否需要虚拟声卡</th>
+                <th style="width: 38%;">是否需要虚拟声卡</th>
             </tr>
         </thead>
         <tbody>
             <tr>
-                <td><span class="tag tag-cyan">推荐</span><strong>VST3 插件模式</strong></td>
+                <td><span class="tag tag-cyan">推荐 · 零驱动</span><strong>全流媒体免驱直通</strong></td>
+                <td>QQ 音乐（7.1.4 全景声/臻品）、Apple Music（杜比全景声/无损）、网易云、B 站、本地播放器</td>
+                <td><strong>不需要</strong>，输入源选「全流媒体免驱直通」，输出选实体耳机即可</td>
+            </tr>
+            <tr>
+                <td><span class="tag tag-cyan">DAW 插件</span><strong>VST3 插件模式</strong></td>
                 <td>Cubase / Nuendo / Reaper / Pro Tools / Studio One 等宿主内的 7.1.4 / 9.1.6 全景声混音与母带监听</td>
                 <td><strong>不需要</strong>，直接插入多声道监听总线即可使用</td>
             </tr>
             <tr>
-                <td><span class="tag tag-gold">独立版</span><strong>桌面独立模式</strong></td>
-                <td>监听 Windows 系统声音、Apple Music、浏览器或本地全景声播放器输出</td>
+                <td><span class="tag tag-gold">游戏 / 全局</span><strong>虚拟声卡桥接模式</strong></td>
+                <td>打游戏（5.1 / 7.1，零 DLL 注入不触发反作弊）或接管系统全局声音</td>
                 <td><strong>需要</strong>自行安装第三方虚拟声卡（如 VB-Cable 或 VB-Audio Matrix）</td>
             </tr>
         </tbody>
@@ -233,35 +238,25 @@
         <strong>避坑提示：</strong>请勿把「物理输出设备」也选成虚拟声卡，否则会形成声音回环或无声；输入选虚拟声卡、输出选你的实体耳机/声卡即可。
     </div>
 
-    <h2>三、Apple Music 跑通杜比全景声教程（搭配 Final Spatial Audio / NSp）</h2>
-    <p>Windows 版 Apple Music 默认只有在系统输出端点支持空间音频时，才会输出真正的杜比全景声（Dolby Atmos）。通过搭配第三方工具 <strong>Final Spatial Audio（简称 NSp / NativeSpatialPipe）</strong>，即可在 Windows 上把 Apple Music 的全景声实时解码为 <strong>7.1.4（12 声道）</strong> 或 <strong>9.1.6（16 声道）</strong> 无损 PCM 音频流，再交由 <strong>AuralMonitor 360</strong> 进行 BRIR 双耳听音室渲染。</p>
+    <h2>三、Apple Music 跑通杜比全景声教程（支持免虚拟声卡直通）</h2>
+    <p>v1.1 起已支持直接拦截 Apple Music 后台进程（<code>AMPLibraryAgent.exe</code>）的 Windows Spatial Audio 空间音频流（7.1.4 静态床 + 动态 3D 对象），<strong>无需安装虚拟声卡即可直通 Auralis 360</strong>；如需 9.1.6 或同时接管游戏，也可继续使用传统虚拟声卡桥接。</p>
 
     <div class="card">
-        <h3>完整音频链路</h3>
-        <p><code>Apple Music (Dolby Atmos)</code> &rarr; <code>Final Spatial Audio (NSp 实时解码 7.1.4 / 9.1.6)</code> &rarr; <code>虚拟声卡 (VB-Audio Matrix)</code> &rarr; <code>AuralMonitor 360 (BRIR 空间渲染)</code> &rarr; <code>实体耳机 / 专业声卡</code></p>
+        <h3>方式一（推荐 · 免虚拟声卡直通）</h3>
+        <ol>
+            <li>安装 Windows 版 <strong>Apple Music</strong>，进入 <code>设置 &rarr; 播放</code>，将 <strong>杜比全景声（Dolby Atmos）</strong> 设为 <strong>始终打开</strong>。</li>
+            <li>安装 <strong>Final Spatial Audio (NSp)</strong>（<a href="https://github.com/BestGreed/NativeSpatialPipe" target="_blank">https://github.com/BestGreed/NativeSpatialPipe</a>）以放行 Apple Music 杜比全景声解码。</li>
+            <li>打开 <strong>Auralis 360</strong>，输入源保持 <code>全流媒体免驱直通</code>，输出选你的实体耳机（物理耳机口上的 Windows Sonic 请保持关闭），重开一次 Apple Music 播放即可看到 12 路电平表独立跳动。</li>
+            <li><em>音量提示</em>：Apple Music 播普通无损时内置音量滑块正常；播杜比全景声对象流时其客户端会旁路内置滑块，请直接用键盘/系统音量或 Auralis 360 音量旋钮调节。</li>
+        </ol>
     </div>
 
     <div class="card">
-        <h3>详细配置步骤</h3>
+        <h3>方式二（传统虚拟声卡桥接 · 适合 9.1.6 或同时打游戏）</h3>
+        <p><code>Apple Music (Dolby Atmos)</code> &rarr; <code>Final Spatial Audio (NSp 实时解码 7.1.4 / 9.1.6)</code> &rarr; <code>虚拟声卡 (VB-Audio Matrix)</code> &rarr; <code>Auralis 360 (BRIR 空间渲染)</code> &rarr; <code>实体耳机 / 专业声卡</code></p>
         <ol>
-            <li><strong>开启 Apple Music 杜比全景声</strong>：在 Microsoft Store 安装 Windows 版 Apple Music，进入 <code>设置 &rarr; 播放</code>，将 <strong>杜比全景声（Dolby Atmos）</strong> 设为 <strong>始终打开（Always On）</strong>。</li>
-            <li><strong>安装虚拟声卡</strong>：按上一节指引，自行前往官网安装 <strong>VB-Audio Matrix</strong>（推荐，原生支持 12 / 16 通道无损传输）。</li>
-            <li><strong>安装并配置 Final Spatial Audio (NSp)</strong>：
-                <ul>
-                    <li>前往官方仓库自行下载并安装 <strong>Final Spatial Audio (NSp / NativeSpatialPipe)</strong>：<a href="https://github.com/BestGreed/NativeSpatialPipe" target="_blank">https://github.com/BestGreed/NativeSpatialPipe</a></li>
-                    <li>在 NSp 配置向导中选择输出声道布局为 <strong>7.1.4（12ch）</strong> 或 <strong>9.1.6（16ch）</strong>；</li>
-                    <li>将 NSp 的多声道输出目标指向 <strong>VB-Audio Matrix</strong> 的虚拟输入通道；</li>
-                    <li>在 Windows 系统声音设置中，将默认播放设备切换为 NSp 提供的空间音频输出端点，并确认系统「空间音效」处于开启状态。</li>
-                </ul>
-            </li>
-            <li><strong>在 AuralMonitor 360 中接入渲染</strong>：
-                <ul>
-                    <li>打开 <strong>AuralMonitor 360</strong> 独立版，在音频设置弹窗里将<strong>输入源</strong>设为 <code>VBMatrix In 1</code>（跨设备桥接模式）或 <code>VB-Matrix VASIO-64A / VASIO-128</code>（专业 ASIO 模式）；</li>
-                    <li>将<strong>物理输出</strong>设为你的实体耳机或专业声卡；</li>
-                    <li>在主界面确认声道格式与 NSp 保持一致（<strong>7.1.4</strong> 或 <strong>9.1.6</strong>）。</li>
-                </ul>
-            </li>
-            <li><strong>验证成功</strong>：在 Apple Music 播放任意带有「杜比全景声」标识的歌曲，观察 AuralMonitor 360 听音室视图——此时 <strong>12 个或 16 个扬声器电平表会同步独立跳动</strong>，代表已成功跑通真多声道全景声监听！</li>
+            <li>安装 <strong>VB-Audio Matrix</strong> 与 <strong>Final Spatial Audio (NSp)</strong>，在 NSp 中选择 <strong>7.1.4（12ch）</strong> 或 <strong>9.1.6（16ch）</strong> 并指向 <code>VB-Audio Matrix</code>；</li>
+            <li>在 <strong>Auralis 360</strong> 音频设置里将<strong>输入源</strong>设为 <code>VBMatrix In 1</code>（或 <code>VB-Matrix VASIO</code>），<strong>物理输出</strong>设为实体耳机或专业声卡即可。</li>
         </ol>
     </div>
 

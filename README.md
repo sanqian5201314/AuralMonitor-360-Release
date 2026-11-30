@@ -1,10 +1,13 @@
-# 聆境 · Auralis (Auralis 360) v1.0
+# 聆境 · Auralis (Auralis 360) v1.1
 
 **聆境 · Auralis (Auralis 360)**（原 AuralMonitor 360）是一款面向 Windows 平台的专业多声道（**5.1 / 7.1.4 / 9.1.6**）BRIR 双耳空间音频监听软件，提供 **Standalone 独立桌面版** 与 **VST3 插件** 两种形态，让你用普通监听耳机精准还原实体多声道混音室的声场与声像定位。
 
-> 📥 **v1.0 安装包下载**：请点击页面右侧 **[Releases](../../releases)** 下载最新 Windows 安装程序（`Auralis_360_V1.0_Setup.exe`）或便携压缩包（`Auralis_360_V1.0_Portable.zip`）。  
-> ✨ **v1.0 重磅更新**：内置**全流媒体免驱直通 + 7.1.4 全景声解码运行时**，无需安装任何第三方虚拟声卡或解码器，装完即可直接听 QQ 音乐 7.1.4 杜比全景声与各大流媒体平台。  
-> 📖 **离线文档**：[点击查看 / 下载 PDF 完整使用说明书](docs/AuralMonitor360_使用说明书.pdf)
+> 📥 **最新版安装包下载**：请点击页面右侧 **[Releases](../../releases)** 下载最新 Windows 安装程序或便携压缩包。  
+> ✨ **v1.1 重磅更新**：
+> - **Apple Music（Windows 版）免虚拟声卡直通**：新增 `AMPLibraryAgent.exe` 与 Windows Spatial Audio（`ISpatialAudioClient` 7.1.4 静态床 + 动态 3D 对象）实时截流，普通无损与杜比全景声均可零虚拟声卡直通 Auralis 360；
+> - **静态内置 VC++ 运行库（`/MT`）**：`Auralis 360.exe`、`VST3` 与安装程序彻底去除 `vcruntime140.dll` / `msvcp140.dll` 外部依赖，任何干净 Windows 电脑双击开箱即用；
+> - **内置全流媒体免驱直通 + 7.1.4 全景声解码运行时**：无需安装任何第三方虚拟声卡或解码器，装完即可直接听 QQ 音乐 7.1.4、Apple Music 杜比全景声与各大流媒体平台。  
+> 📖 **离线文档**：[点击查看 / 下载完整使用说明书 (HTML)](docs/使用说明书.html) · [PDF 版](docs/AuralMonitor360_使用说明书.pdf)
 
 ---
 
@@ -29,76 +32,55 @@
 
 > ✨ **开箱即用说明**：`v1.0` 安装包已在 `decoder/` 目录中**内置**了第三方开源 7.1.4 解码运行时（[Omniphony](https://github.com/mgth/Omniphony) + [mpv-omniphony](https://github.com/mgth/mpv-omniphony)），以便大家装完就能直接听歌；**无需再自行安装 VB-Cable、VB-Matrix 或任何第三方解码器**。
 
-### 🎧 模式 0（推荐）：QQ 音乐 7.1.4 全景声 / 全平台流媒体免驱直通
+### 🎧 模式 0（推荐）：QQ 音乐 / Apple Music / 全平台流媒体免驱直通（零虚拟声卡）
 
 #### 1. 下载与安装
-- 前往本仓库右侧 **[Releases (v1.0)](https://github.com/sanqian5201314/Auralis-360/releases/tag/v1.0)** 下载：
-  - **`Auralis_360_V1.0_Setup.exe`**（一键安装包，推荐，装完即用）
-  - 或 **`Auralis_360_V1.0_Portable.zip`**（绿色免安装版，解压运行 `Auralis 360.exe`）
-- **外部前置需求**：仅需电脑上装有 **QQ 音乐 Windows 桌面客户端**（播放杜比全景声/臻品全景声曲目需 QQ 音乐会员）以及一副正常出声的耳机。
+- 前往本仓库右侧 **[Releases](https://github.com/sanqian5201314/Auralis-360/releases)** 下载最新版本：
+  - **一键安装包（Setup.exe，推荐）**：装完即用，已静态内置 VC++ 运行库，裸机零依赖；
+  - 或 **绿色便携版（Portable.zip）**：解压直接运行 `Auralis 360.exe`。
+- **适用范围**：QQ 音乐（7.1.4 杜比全景声 / 臻品 / SQ）、Apple Music（Windows 版无损 / 杜比全景声）、网易云音乐、酷狗、B 站、PotPlayer、MPC-BE 等桌面影音客户端。
 
 #### 2. 配置与播放步骤
 1. **启动 Auralis 360**：
-   - 在干净电脑上首次启动会自动设为 **`全流媒体免驱直通 (QQ全景声7.1.4 + 臻品/网易云/B站/全平台)`**，并将物理输出指向你的默认耳机/声卡。
+   - 在干净电脑上首次启动会自动设为 **`全流媒体免驱直通 (QQ全景声7.1.4 + 臻品/网易云/B站/全平台)`**，并将物理输出指向你的默认耳机/声卡（如 `耳机 (Realtek(R) Audio)`）。
    - 若电脑以前装过 VB-Matrix / VB-Cable，请在 Auralis 360 音频设置中手动确认：**输入源** = `全流媒体免驱直通`，**物理输出** = 你的实体耳机/声卡。
-2. **打开 QQ 音乐播放**：
-   - 保持 Auralis 360 运行，再打开（或重开一次）QQ 音乐（后台每 2 秒自动注入零驱动采集 Hook）。
-   - QQ 音乐音频输出保持**系统默认**即可（建议关闭 QQ 音乐自带环绕/均衡器，避免与双耳渲染叠加）。
-   - 任选一首 **杜比全景声 / 臻品全景声** 歌曲，将音质切到全景声并播放；1～2 秒内软件上的 12 路电平表会开始跳动，耳机即可听到 7.1.4 双耳空间音频。
-   - 切回普通立体声 / 臻品母带 / SQ 或网易云、B 站客户端时会自动无缝切换，无需改设置。
+   - **重要**：物理耳机输出口上的 Windows 空间音效（如 Windows Sonic）请保持**关闭**，避免二次双耳渲染。
+2. **打开播放器直接听**：
+   - 保持 Auralis 360 运行，再打开（或重开一次）**QQ 音乐**、**Apple Music**、**网易云**或**B 站**（后台每 2 秒自动注入零驱动采集 Hook）。
+   - **QQ 音乐**：音频输出保持系统默认（建议关闭 QQ 音乐自带环绕/均衡器），选一首 **杜比全景声 / 臻品全景声** 播放，1～2 秒内 12 路电平表即会跳动。
+   - **Apple Music（Windows 版）**：普通无损立体声开箱即过 Auralis 360；播放杜比全景声时（搭配 NSp / 空间音频开启），Auralis 360 会自动截获其 `ISpatialAudioClient` 7.1.4 静态床 + 动态 3D 对象并实时混入 12 声道直通渲染（注：Apple Music 播杜比全景声时客户端内置音量条会被其自身旁路，请直接用键盘/系统音量或 Auralis 360 音量旋钮调节；播普通无损时内置音量条正常）。
+   - 不同平台和音质之间切换时会自动无缝接管，无需手动改设置。
 
 ### 模式 A：DAW 插件模式（无需虚拟声卡）
 在 Cubase / Nuendo / Reaper / Pro Tools / Studio One 等宿主中，直接将 **Auralis 360 (`VST3/Auralis 360.vst3`)** 加载到 7.1.4 或 9.1.6 监听总线轨即可使用。
 
-### 模式 B：独立版接管系统/游戏声音（可选，需自行安装虚拟声卡）
+### 模式 B：打游戏（5.1 / 7.1）与全局接管系统声音（虚拟声卡桥接，零反作弊风险）
+> 🛡️ **为什么游戏不走免驱直通？** 免驱直通使用用户态 DLL 截流，为保护账号安全，白名单**严格屏蔽所有游戏与反作弊进程**。打游戏请使用下方的虚拟声卡桥接，**零 DLL 注入，绝对不触发反作弊**。
+
 1. 前往官网自行下载安装虚拟声卡（二选一）：
    - **VB-Cable（免费轻量，适合日常）**：https://vb-audio.com/Cable/
-   - **VB-Audio Matrix（推荐，支持 12 / 16 通道无损全景声）**：https://vb-audio.com/Matrix/
-2. 打开 **Auralis 360** 独立版，在弹窗中选择：
+   - **VB-Audio Matrix（推荐，支持 5.1 / 7.1 / 7.1.4 / 9.1.6 无损多声道）**：https://vb-audio.com/Matrix/
+2. 打开 **Auralis 360** 独立版，在音频设置中选择：
    - **输入源**：刚装好的虚拟声卡（如 `CABLE Input` 或 `VBMatrix In 1`）
    - **物理输出**：你的实体耳机或专业声卡（支持实体 ASIO 或 Windows Audio）
-3. 将 Windows 系统播放设备切到对应的虚拟声卡，即可直接从耳机出声。
+3. 将 Windows 系统默认播放设备切到对应的虚拟声卡（需要多声道游戏音效时，可在 Windows 声音设置里将虚拟声卡扬声器布局设为 5.1 / 7.1），即可安全接管所有游戏与系统声音。
 
 ---
 
-## 🎧 Windows 版 Apple Music 跑通杜比全景声教程（搭配 Final Spatial Audio / NSp）
+## 🎧 Windows 版 Apple Music 杜比全景声进阶说明（搭配 Final Spatial Audio / NSp）
 
-Windows 版 Apple Music 只有在检测到系统默认音频端点支持 **空间音频（Dolby Atmos）** 时，才会真正输出多声道全景声。通过搭配第三方软件 **Final Spatial Audio（简称 NSp / NativeSpatialPipe）**，即可在 Windows 上完整跑通 **7.1.4 / 9.1.6 无损杜比全景声 → AuralMonitor 360 双耳渲染**。
+Windows 版 Apple Music 只有在检测到空间音频管线（Dolby Atmos / NSp）就绪时才会下发杜比全景声流。现在你有**两种接入方式**：
 
-### 完整信号链路
+### 方式一（推荐 · 免虚拟声卡直通）
+- 安装 Windows 版 **Apple Music**（设置 → 播放 → 杜比全景声设为 **始终打开**）与 **Final Spatial Audio (NSp)**（https://github.com/BestGreed/NativeSpatialPipe）；
+- **无需安装 VB-Audio Matrix / VB-Cable**：Auralis 360 输入源选 **`全流媒体免驱直通`**、输出选你的 **`实体耳机`**，重启一次 Apple Music 播放全景声曲目即可直接看到 12 路电平表跳动。
+
+### 方式二（传统虚拟声卡桥接，适合需要 9.1.6 或同时打游戏）
 ```text
-Apple Music (Dolby Atmos)
-   ↓
-Final Spatial Audio (NSp 实时解码 7.1.4 / 9.1.6)
-   ↓
-虚拟声卡 (VB-Audio Matrix 12ch / 16ch)
-   ↓
-AuralMonitor 360 (BRIR 听音室双耳卷积 + 耳机补偿)
-   ↓
-实体耳机 / 专业声卡 (ASIO / Windows Audio)
+Apple Music (Dolby Atmos) → Final Spatial Audio (NSp 7.1.4 / 9.1.6) → 虚拟声卡 (VB-Audio Matrix) → Auralis 360 → 实体耳机 / 专业声卡
 ```
-
-### 详细步骤
-
-1. **开启 Apple Music 杜比全景声**
-   - 在 Microsoft Store 安装 Windows 版 **Apple Music**；
-   - 进入 `设置 → 播放`，将 **杜比全景声（Dolby Atmos）** 设为 **始终打开（Always On）**。
-2. **安装多通道虚拟声卡**
-   - 前往官网自行下载并安装 **VB-Audio Matrix**（https://vb-audio.com/Matrix/），用于承接 12 声道（7.1.4）或 16 声道（9.1.6）无损音频流。
-3. **安装并配置 Final Spatial Audio (NSp)**
-   - 前往官方仓库自行下载并安装 **Final Spatial Audio (NSp / NativeSpatialPipe)**：https://github.com/BestGreed/NativeSpatialPipe
-   - 在 NSp 配置向导中选择输出布局为 **7.1.4（12 声道）** 或 **9.1.6（16 声道）**；
-   - 将 NSp 的多声道输出目标指向 **VB-Audio Matrix** 虚拟输入通道；
-   - 在 Windows 声音设置中，将默认播放设备设为 NSp 接管的系统空间音频端点，并确认系统「空间音效」已开启。
-4. **打开 AuralMonitor 360 接入渲染**
-   - 启动 **AuralMonitor 360** 独立版；
-   - 在「音频输入与耳机直通设置」弹窗中：
-     - **输入源**选 `VBMatrix In 1`（跨设备桥接模式）或 `VB-Matrix VASIO-64A / VASIO-128`（ASIO 矩阵模式）；
-     - **物理输出**选你的实体耳机或专业声卡（请勿选成虚拟声卡，避免回环）；
-   - 在主界面确认声道格式与 NSp 一致（**7.1.4** 或 **9.1.6**）。
-5. **验证效果**
-   - 在 Apple Music 播放任意带有 **杜比全景声** 标识的歌曲；
-   - 观察 AuralMonitor 360 的听音室视图：当 **12 路或 16 路扬声器电平表同步独立跳动** 时，即表示已成功跑通真多声道杜比全景声监听！
+1. 安装 **VB-Audio Matrix** 与 **Final Spatial Audio (NSp)**，在 NSp 中选择 **7.1.4（12ch）** 或 **9.1.6（16ch）** 并指向 `VB-Audio Matrix`；
+2. 在 **Auralis 360** 中将**输入源**设为 `VBMatrix In 1`（或 `VB-Matrix VASIO`），**物理输出**设为你的实体耳机或专业声卡即可。
 
 ---
 
