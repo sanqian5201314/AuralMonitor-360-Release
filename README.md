@@ -5,7 +5,6 @@
 > 📥 **最新版安装包下载**：请点击页面右侧 **[Releases](../../releases)** 下载最新 Windows 安装程序或便携压缩包。  
 > ✨ **v1.1 重磅更新**：
 > - **Apple Music（Windows 版）免虚拟声卡直通**：新增 `AMPLibraryAgent.exe` 与 Windows Spatial Audio（`ISpatialAudioClient` 7.1.4 静态床 + 动态 3D 对象）实时截流，普通无损与杜比全景声均可零虚拟声卡直通 Auralis 360；
-> - **静态内置 VC++ 运行库（`/MT`）**：`Auralis 360.exe`、`VST3` 与安装程序彻底去除 `vcruntime140.dll` / `msvcp140.dll` 外部依赖，任何干净 Windows 电脑双击开箱即用；
 > - **内置全流媒体免驱直通 + 7.1.4 全景声解码运行时**：无需安装任何第三方虚拟声卡或解码器，装完即可直接听 QQ 音乐 7.1.4、Apple Music 杜比全景声与各大流媒体平台。  
 > 📖 **离线文档**：[点击查看 / 下载完整使用说明书 (HTML)](docs/使用说明书.html) · [PDF 版](docs/AuralMonitor360_使用说明书.pdf)
 
@@ -36,7 +35,7 @@
 
 #### 1. 下载与安装
 - 前往本仓库右侧 **[Releases](https://github.com/sanqian5201314/Auralis-360/releases)** 下载最新版本：
-  - **一键安装包（Setup.exe，推荐）**：装完即用，已静态内置 VC++ 运行库，裸机零依赖；
+  - **一键安装包（Setup.exe，推荐）**：装完即用，开箱零依赖；
   - 或 **绿色便携版（Portable.zip）**：解压直接运行 `Auralis 360.exe`。
 - **适用范围**：QQ 音乐（7.1.4 杜比全景声 / 臻品 / SQ）、Apple Music（Windows 版无损 / 杜比全景声）、网易云音乐、酷狗、B 站、PotPlayer、MPC-BE 等桌面影音客户端。
 
