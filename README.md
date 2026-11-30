@@ -2,7 +2,7 @@
 
 **聆境 · Auralis (Auralis 360)**（原 AuralMonitor 360）是一款面向 Windows 平台的专业多声道（**5.1 / 7.1.4 / 9.1.6**）BRIR 双耳空间音频监听软件，提供 **Standalone 独立桌面版** 与 **VST3 插件** 两种形态，让你用普通监听耳机精准还原实体多声道混音室的声场与声像定位。
 
-> 📥 **v1.0 安装包下载**：请点击页面右侧 **[Releases](../../releases)** 下载最新 Windows 安装程序（`Auralis_360_Trial_Setup.exe`）或便携压缩包（`Auralis_360_Trial_Portable.zip`）。  
+> 📥 **v1.0 安装包下载**：请点击页面右侧 **[Releases](../../releases)** 下载最新 Windows 安装程序（`Auralis_360_V1.0_Setup.exe`）或便携压缩包（`Auralis_360_V1.0_Portable.zip`）。  
 > ✨ **v1.0 重磅更新**：内置**全流媒体免驱直通 + 7.1.4 全景声解码运行时**，无需安装任何第三方虚拟声卡或解码器，装完即可直接听 QQ 音乐 7.1.4 杜比全景声与各大流媒体平台。  
 > 📖 **离线文档**：[点击查看 / 下载 PDF 完整使用说明书](docs/AuralMonitor360_使用说明书.pdf)
 
@@ -32,9 +32,9 @@
 ### 🎧 模式 0（推荐）：QQ 音乐 7.1.4 全景声 / 全平台流媒体免驱直通
 
 #### 1. 下载与安装
-- 前往本仓库右侧 **[Releases (v1.0)](https://github.com/sanqian5201314/AuralMonitor-360-Release/releases/tag/v1.0)** 下载：
-  - **`Auralis_360_Trial_Setup.exe`**（一键安装包，推荐，装完即用）
-  - 或 **`Auralis_360_Trial_Portable.zip`**（绿色免安装版，解压运行 `Auralis 360.exe`）
+- 前往本仓库右侧 **[Releases (v1.0)](https://github.com/sanqian5201314/Auralis-360/releases/tag/v1.0)** 下载：
+  - **`Auralis_360_V1.0_Setup.exe`**（一键安装包，推荐，装完即用）
+  - 或 **`Auralis_360_V1.0_Portable.zip`**（绿色免安装版，解压运行 `Auralis 360.exe`）
 - **外部前置需求**：仅需电脑上装有 **QQ 音乐 Windows 桌面客户端**（播放杜比全景声/臻品全景声曲目需 QQ 音乐会员）以及一副正常出声的耳机。
 
 #### 2. 配置与播放步骤
