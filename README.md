@@ -27,16 +27,34 @@
 
 ## 快速上手
 
-> **声明**：本软件安装包仅包含 **AuralMonitor 360** 本体，**不捆绑**任何第三方虚拟声卡或解码器安装包。
+> ✨ **开箱即用说明**：`v1.0` 安装包已在 `decoder/` 目录中**内置**了第三方开源 7.1.4 解码运行时（[Omniphony](https://github.com/mgth/Omniphony) + [mpv-omniphony](https://github.com/mgth/mpv-omniphony)），以便大家装完就能直接听歌；**无需再自行安装 VB-Cable、VB-Matrix 或任何第三方解码器**。
+
+### 🎧 模式 0（推荐）：QQ 音乐 7.1.4 全景声 / 全平台流媒体免驱直通
+
+#### 1. 下载与安装
+- 前往本仓库右侧 **[Releases (v1.0)](https://github.com/sanqian5201314/AuralMonitor-360-Release/releases/tag/v1.0)** 下载：
+  - **`Auralis_360_Trial_Setup.exe`**（一键安装包，推荐，装完即用）
+  - 或 **`Auralis_360_Trial_Portable.zip`**（绿色免安装版，解压运行 `Auralis 360.exe`）
+- **外部前置需求**：仅需电脑上装有 **QQ 音乐 Windows 桌面客户端**（播放杜比全景声/臻品全景声曲目需 QQ 音乐会员）以及一副正常出声的耳机。
+
+#### 2. 配置与播放步骤
+1. **启动 Auralis 360**：
+   - 在干净电脑上首次启动会自动设为 **`全流媒体免驱直通 (QQ全景声7.1.4 + 臻品/网易云/B站/全平台)`**，并将物理输出指向你的默认耳机/声卡。
+   - 若电脑以前装过 VB-Matrix / VB-Cable，请在 Auralis 360 音频设置中手动确认：**输入源** = `全流媒体免驱直通`，**物理输出** = 你的实体耳机/声卡。
+2. **打开 QQ 音乐播放**：
+   - 保持 Auralis 360 运行，再打开（或重开一次）QQ 音乐（后台每 2 秒自动注入零驱动采集 Hook）。
+   - QQ 音乐音频输出保持**系统默认**即可（建议关闭 QQ 音乐自带环绕/均衡器，避免与双耳渲染叠加）。
+   - 任选一首 **杜比全景声 / 臻品全景声** 歌曲，将音质切到全景声并播放；1～2 秒内软件上的 12 路电平表会开始跳动，耳机即可听到 7.1.4 双耳空间音频。
+   - 切回普通立体声 / 臻品母带 / SQ 或网易云、B 站客户端时会自动无缝切换，无需改设置。
 
 ### 模式 A：DAW 插件模式（无需虚拟声卡）
-在 Cubase / Nuendo / Reaper / Pro Tools / Studio One 等宿主中，直接将 **AuralMonitor 360 (VST3)** 加载到 7.1.4 或 9.1.6 监听总线轨即可使用。
+在 Cubase / Nuendo / Reaper / Pro Tools / Studio One 等宿主中，直接将 **Auralis 360 (`VST3/Auralis 360.vst3`)** 加载到 7.1.4 或 9.1.6 监听总线轨即可使用。
 
-### 模式 B：独立版监听系统声音（需自助安装虚拟声卡）
+### 模式 B：独立版接管系统/游戏声音（可选，需自行安装虚拟声卡）
 1. 前往官网自行下载安装虚拟声卡（二选一）：
    - **VB-Cable（免费轻量，适合日常）**：https://vb-audio.com/Cable/
    - **VB-Audio Matrix（推荐，支持 12 / 16 通道无损全景声）**：https://vb-audio.com/Matrix/
-2. 打开 **AuralMonitor 360** 独立版，在弹窗中选择：
+2. 打开 **Auralis 360** 独立版，在弹窗中选择：
    - **输入源**：刚装好的虚拟声卡（如 `CABLE Input` 或 `VBMatrix In 1`）
    - **物理输出**：你的实体耳机或专业声卡（支持实体 ASIO 或 Windows Audio）
 3. 将 Windows 系统播放设备切到对应的虚拟声卡，即可直接从耳机出声。
@@ -96,6 +114,10 @@ AuralMonitor 360 (BRIR 听音室双耳卷积 + 耳机补偿)
 ---
 
 ## 许可与第三方声明
-- **软件许可**：本仓库仅用于 **AuralMonitor 360** 的公开文档展示、版本发布与问题反馈，软件本体为闭源分发，详见 [LICENSE](LICENSE)。
-- **第三方组件与开源致谢**：本软件基于 JUCE 8 构建，并参考了 AutoEQ（MIT）耳机校准参数与公开声学脉冲数据，完整声明详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
-- 教程中提及的第三方工具（VB-Cable、VB-Audio Matrix、Final Spatial Audio / NSp、Apple Music 等）均由其各自官方独立提供，请从各自官方渠道下载。
+- **软件许可**：本仓库仅用于 **聆境 · Auralis (Auralis 360)** 的公开文档展示、版本发布与问题反馈，软件本体为闭源分发，详见 [LICENSE](LICENSE)。
+- **内置第三方解码运行时（独立外部子进程，GPL / LGPL）**：为方便用户开箱即用，安装包内 `decoder/` 目录下随附了独立调用的第三方开源 7.1.4 解码运行时，版权与源码均归原作者及社区所有，不适用本软件闭源许可：
+  - **Omniphony**：https://github.com/mgth/Omniphony （预编译发布页：https://github.com/mgth/Omniphony/releases）
+  - **mpv-omniphony**：https://github.com/mgth/mpv-omniphony （源码分支：https://github.com/mgth/mpv ，GPLv2+/GPLv3）
+  - **FFmpeg**：https://ffmpeg.org/ （随 `mpv-omniphony` 分发，LGPL/GPL）
+- **其他第三方组件与公开数据**：本软件基于 JUCE 8 构建，并参考了 AutoEQ（MIT）耳机校准参数与 TU Berlin MO-BRIR 公开学术脉冲数据，完整声明详见 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
+- 教程中提及的其它第三方工具（VB-Cable、VB-Audio Matrix、Final Spatial Audio / NSp、Apple Music 等）均由其各自官方独立提供，请从各自官方渠道下载。
