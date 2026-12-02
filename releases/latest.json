@@ -1,10 +1,10 @@
 {
     "version":  "1.3.2",
-    "sha256":  "28a3f2298e42ba4c805bb629ca03743da6d25447d6fb6cfb93020ef4f90075b2",
+    "sha256":  "1d07a869fb26ec45f0a131740b1bcc4a293b769bfd66a0994be374cc716fba65",
     "notes":  "v1.3.2：新增关闭窗口询问（最小化到托盘/退出应用）；统一音频设置入口；消除 Windows 切声卡闪黑框；安全加固与稳定性提升",
     "urls":  [
-                 "https://ghfast.top/https://raw.githubusercontent.com/sanqian5201314/Auralis-360/main/releases/Auralis_360_v1.3.2.exe",
-                 "https://gh-proxy.com/https://raw.githubusercontent.com/sanqian5201314/Auralis-360/main/releases/Auralis_360_v1.3.2.exe",
-                 "https://raw.githubusercontent.com/sanqian5201314/Auralis-360/main/releases/Auralis_360_v1.3.2.exe"
+                 "https://ghfast.top/https://raw.githubusercontent.com/still3k/Auralis-360/main/releases/Auralis_360_v1.3.2.exe",
+                 "https://gh-proxy.com/https://raw.githubusercontent.com/still3k/Auralis-360/main/releases/Auralis_360_v1.3.2.exe",
+                 "https://raw.githubusercontent.com/still3k/Auralis-360/main/releases/Auralis_360_v1.3.2.exe"
              ]
 }

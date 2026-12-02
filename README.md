@@ -38,7 +38,7 @@
 ### 🎧 模式 0（推荐）：QQ 音乐 / Apple Music / 全平台流媒体免驱直通（零虚拟声卡）
 
 #### 1. 下载与安装
-- 前往本仓库右侧 **[Releases](https://github.com/sanqian5201314/Auralis-360/releases)** 下载最新版本：
+- 前往本仓库右侧 **[Releases](https://github.com/still3k/Auralis-360/releases)** 下载最新版本：
   - **一键安装包（Setup.exe，推荐）**：装完即用，开箱零依赖；
   - 或 **绿色便携版（Portable.zip）**：解压直接运行 `Auralis 360.exe`。
 - **适用范围**：QQ 音乐（7.1.4 杜比全景声 / 臻品 / SQ）、Apple Music（Windows 版无损 / 杜比全景声）、网易云音乐、酷狗、B 站、PotPlayer、MPC-BE 等桌面影音客户端。
