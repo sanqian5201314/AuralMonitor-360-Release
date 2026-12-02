@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>AuralMonitor 360 v2.0 — 用户使用说明书</title>
+    <title>聆境 · Auralis 360 v1.3.2 — 用户使用说明书</title>
     <style>
         :root {
             --bg-color: #0b1116;
@@ -165,12 +165,12 @@
 <body>
 <div class="container">
     <header>
-        <h1>AuralMonitor 360 — 用户使用说明书</h1>
-        <p class="subtitle">版本 v2.0（Windows） · 多声道（7.1.4 / 9.1.6）BRIR 双耳空间音频监听软件（独立版 + VST3 插件）</p>
+        <h1>聆境 · Auralis 360 — 用户使用说明书</h1>
+        <p class="subtitle">版本 v1.3.2（Windows） · 多声道（7.1.4 / 9.1.6）BRIR 双耳空间音频监听软件（独立版 + VST3 插件）</p>
     </header>
 
     <div class="alert-box">
-        <strong>说明：</strong><strong>聆境 · Auralis 360 v1.1</strong> 已内置<strong>全流媒体免驱直通引擎</strong>（支持 QQ 音乐 7.1.4 全景声、Apple Music 杜比全景声与无损、网易云、B 站等免虚拟声卡直通），开箱即用。仅在打游戏（5.1/7.1）或接管全系统声音时，才需按第 2 节自行安装虚拟声卡。
+        <strong>开箱即用说明：</strong><strong>聆境 · Auralis 360 v1.3.2</strong> 已内置校准版 <strong>SADIE II 7.1.4 专业听音室</strong> 与 <strong>全流媒体免驱直通引擎</strong>。日常听 <strong>QQ 音乐、网易云、酷狗、B 站客户端、Apple Music、PotPlayer / Foobar2000</strong>，<strong>完全不需要安装任何虚拟声卡</strong>，解压双击运行即可直接听！仅在打游戏或需要接管浏览器网页/全电脑声音时，才需按第 3 节按需选装虚拟声卡。
     </div>
 
     <h2>一、三种使用模式</h2>
@@ -201,11 +201,27 @@
         </tbody>
     </table>
 
-    <h2>二、独立版虚拟声卡配置指南（自助下载安装）</h2>
-    <p>独立版内置了 <strong>WASAPI Loopback 跨设备直通桥接引擎</strong>（支持无锁环形缓冲与自动重采样，免去采样率冲突），你只需先从官网装好虚拟声卡，剩下的连线由软件自动完成。</p>
+    <h2>二、快速上手：全流媒体免驱直通（默认推荐，无需虚拟声卡）</h2>
+    <p>适合所有听歌、看视频的日常用户——<strong>零驱动、零虚拟声卡、解压即用</strong>。</p>
 
     <div class="card">
-        <h3>第 1 步：前往官网自行下载并安装虚拟声卡（二选一）</h3>
+        <h3>只需 3 步直接出声</h3>
+        <ol>
+            <li><strong>保持文件夹完整并启动软件</strong>：将压缩包完整解压（保留同目录下的 <code>runtime</code> 文件夹），双击运行 <strong>Auralis 360.exe</strong>。</li>
+            <li><strong>确认输出设备</strong>：软件默认输入源已是 <code>全流媒体免驱直通</code>，点击右上角 <strong>设置 &rarr; 音频与声卡设置</strong>，确认「物理输出」指向你当前戴着的耳机或声卡，点击应用即可。</li>
+            <li><strong>直接播放音乐</strong>：打开 <strong>QQ 音乐、网易云音乐、酷狗、B 站客户端、Apple Music、Foobar2000、PotPlayer</strong> 等桌面客户端直接播歌（如果播放器在打开本软件之前就开着，重开一次播放器或切一首歌即可自动接入）。</li>
+        </ol>
+    </div>
+
+    <div class="alert-box">
+        <strong>日常听歌看到这里就可以直接开始听了！</strong> 下面第三节「虚拟声卡」仅用于<strong>打游戏</strong>或<strong>接管浏览器网页声音</strong>，平时听歌请直接跳过，无需下载安装。
+    </div>
+
+    <h2>三、进阶可选：虚拟声卡桥接（仅打游戏 / 接管全局声音时选装）</h2>
+    <p>如果你希望给 <strong>3A 游戏（5.1 / 7.1，零注入不触发反作弊）</strong> 或 <strong>Chrome/Edge 网页</strong> 开启空间音频，才需要安装第三方虚拟声卡；软件内置了 WASAPI Loopback 跨设备直通桥接引擎，装完虚拟声卡即可自动连线。</p>
+
+    <div class="card">
+        <h3>第 1 步（可选）：前往官网下载并安装虚拟声卡（二选一）</h3>
         <ul>
             <li>
                 <span class="tag tag-cyan">日常推荐 · 免费</span><strong>VB-Cable Virtual Audio Device</strong><br>
@@ -221,16 +237,16 @@
     </div>
 
     <div class="card">
-        <h3>第 2 步：启动 AuralMonitor 360 一键打通声音</h3>
+        <h3>第 2 步（可选）：在 Auralis 360 中切换虚拟声卡</h3>
         <ol>
-            <li>双击打开 <strong>AuralMonitor 360</strong> 独立版。</li>
-            <li>在弹出的<strong>「音频输入与耳机直通设置」</strong>窗口中：
+            <li>打开 <strong>聆境 · Auralis 360</strong>，进入右上角 <strong>设置 &rarr; 音频与声卡设置</strong>：
                 <ul>
-                    <li><strong>播放器输入源</strong>：选择你刚装好的虚拟声卡（例如 <code>CABLE Input</code> 或 <code>VBMatrix In 1</code>）。</li>
+                    <li><strong>输入源</strong>：切换为你刚装好的虚拟声卡（例如 <code>CABLE Input</code> 或 <code>VBMatrix In 1</code>）。</li>
                     <li><strong>物理输出设备</strong>：选择你的实体耳机或专业声卡（支持实体 <code>ASIO</code> 或 <code>Windows Audio</code>，并可选择耳机输出通道对如 <code>Out 1+2</code>）。</li>
                 </ul>
             </li>
-            <li>点击确认后，将 Windows 系统默认播放设备（或播放器的音频输出设备）设置为同一个虚拟声卡，即可直接从耳机听到空间音频监听效果。</li>
+            <li>点击应用后，软件会自动把 Windows 系统默认播放设备切到该虚拟声卡，游戏和网页声音即可直接经耳机空间渲染输出。</li>
+            <li><strong>免切换特性</strong>：在虚拟声卡模式下想听 QQ 音乐 7.1.4 杜比全景声时，直接播放即可自动无感接管直通渲染，停播或切回游戏/普通歌曲时自动回退虚拟声卡。</li>
         </ol>
     </div>
 
@@ -238,7 +254,7 @@
         <strong>避坑提示：</strong>请勿把「物理输出设备」也选成虚拟声卡，否则会形成声音回环或无声；输入选虚拟声卡、输出选你的实体耳机/声卡即可。
     </div>
 
-    <h2>三、Apple Music 跑通杜比全景声教程（支持免虚拟声卡直通）</h2>
+    <h2>四、Apple Music 跑通杜比全景声教程（免虚拟声卡直通）</h2>
     <p>v1.1 起已支持直接拦截 Apple Music 后台进程（<code>AMPLibraryAgent.exe</code>）的 Windows Spatial Audio 空间音频流（7.1.4 静态床 + 动态 3D 对象），<strong>无需安装虚拟声卡即可直通 Auralis 360</strong>；如需 9.1.6 或同时接管游戏，也可继续使用传统虚拟声卡桥接。</p>
 
     <div class="card">
@@ -260,7 +276,7 @@
         </ol>
     </div>
 
-    <h2>四、核心功能说明</h2>
+    <h2>五、核心功能说明</h2>
     <table>
         <thead>
             <tr>
@@ -304,12 +320,12 @@
         </tbody>
     </table>
 
-    <h2>五、常见问题排查（FAQ）</h2>
+    <h2>六、常见问题排查（FAQ）</h2>
     <div class="card">
         <h3>1. 独立版打开后听不到声音？</h3>
         <ul>
-            <li>检查 Windows 右下角小喇叭的播放设备是否已切换到虚拟声卡（如 <code>CABLE Input</code>）。</li>
-            <li>检查软件内的「物理输出设备」是否指向你当前戴着的实体耳机或声卡，且顶部未处于 Mute 状态。</li>
+            <li><strong>免驱直通模式</strong>：确认压缩包已完整解压（<code>Auralis 360.exe</code> 同目录下有 <code>runtime</code> 文件夹），然后重开一次音乐播放器或切一首歌即可自动接入。</li>
+            <li><strong>物理输出检查</strong>：点右上角「设置 &rarr; 音频与声卡设置」，确认「物理输出」指向你当前戴着的实体耳机或声卡，且软件内未处于 Mute 状态。</li>
         </ul>
         <h3>2. 专业声卡 ASIO 模式下想用耳机 3/4 通道听怎么办？</h3>
         <ul>
@@ -317,13 +333,13 @@
         </ul>
         <h3>3. 如何更换自己的听音室 BRIR？</h3>
         <ul>
-            <li>准备多声道双耳 <code>.wav</code> 格式的 BRIR 文件（例如 24 声道对应 7.1.4 的 12 路左右耳脉冲，或 32 声道对应 9.1.6），直接用鼠标拖进 AuralMonitor 360 主界面松开即可生效。</li>
+            <li>准备多声道双耳 <code>.wav</code> 格式的 BRIR 文件（例如 24 声道对应 7.1.4 的 12 路左右耳脉冲，或 32 声道对应 9.1.6），直接用鼠标拖进 Auralis 360 主界面松开即可生效。</li>
         </ul>
     </div>
 
     <div class="footer">
-        AuralMonitor 360 · Windows 用户使用说明书<br>
-        第三方虚拟声卡（VB-Cable / VB-Audio Matrix）由其各自官方独立提供，本软件仅提供标准音频接口对接。
+        聆境 · Auralis 360 v1.3.2 · Windows 用户使用说明书<br>
+        内置默认听音室：SADIE II Studio 7.1.4 (University of York, Apache 2.0)
     </div>
 </div>
 </body>
