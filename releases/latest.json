@@ -1,7 +1,7 @@
 {
     "version":  "1.3.2",
-    "sha256":  "1d07a869fb26ec45f0a131740b1bcc4a293b769bfd66a0994be374cc716fba65",
-    "notes":  "v1.3.2：新增关闭窗口询问（最小化到托盘/退出应用）；统一音频设置入口；消除 Windows 切声卡闪黑框；安全加固与稳定性提升",
+    "sha256":  "d87b8fd43c740b2a78d91544c03d509e076cd9a8c97e44a111f89c470ef31bf6",
+    "notes":  "v1.3.2：默认内置听音室升级为约克大学 SADIE II 真力 7.1.4 棚（LFE 与中置已精准校准）；新增关闭窗口托盘询问、统一音频设置入口与消除 Windows 闪黑框",
     "urls":  [
                  "https://ghfast.top/https://raw.githubusercontent.com/still3k/Auralis-360/main/releases/Auralis_360_v1.3.2.exe",
                  "https://gh-proxy.com/https://raw.githubusercontent.com/still3k/Auralis-360/main/releases/Auralis_360_v1.3.2.exe",
