@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenshots/app_icon.png" width="144" height="144" alt="聆境 · Auralis 360"/>
+</p>
+
 # 聆境 · Auralis (Auralis 360) v1.1
 
 **聆境 · Auralis (Auralis 360)**（原 AuralMonitor 360）是一款面向 Windows 平台的专业多声道（**5.1 / 7.1.4 / 9.1.6**）BRIR 双耳空间音频监听软件，提供 **Standalone 独立桌面版** 与 **VST3 插件** 两种形态，让你用普通监听耳机精准还原实体多声道混音室的声场与声像定位。
